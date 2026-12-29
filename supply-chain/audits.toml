@@ -6,11 +6,6 @@ who = "WyattAu <wyatt_au@protonmail.com>"
 criteria = "safe-to-deploy"
 version = "0.1.1"
 
-[[audits.font-parse]]
-who = "WyattAu <wyatt_au@protonmail.com>"
-criteria = "safe-to-deploy"
-version = "0.1.1"
-
 [[audits.pin-project-lite]]
 who = "WyattAu <wyatt_au@protonmail.com>"
 criteria = "safe-to-deploy"
